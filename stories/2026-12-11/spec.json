@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-11",
+ "stories": [
+  {
+   "kicker": "El error que cuesta dinero",
+   "title": "Anunciar tu casa sin el certificado energético",
+   "body": "Pasa más de lo que parece. Y es obligatorio."
+  },
+  {
+   "kicker": "Lo que dice la norma",
+   "title": "Para vender necesitas el certificado, y la letra va en el anuncio.",
+   "body": "La calificación energética debe aparecer en la publicidad de venta. El certificado vale hasta 10 años, o 5 si la letra es G. Encárgalo antes de anunciar."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con CERTIFICADO",
+   "body": "Te digo cómo conseguirlo y si el tuyo sigue vigente.",
+   "cta": true
+  }
+ ]
+}

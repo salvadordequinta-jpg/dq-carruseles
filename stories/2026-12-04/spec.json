@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-04",
+ "stories": [
+  {
+   "kicker": "Si estás pensando en vender",
+   "title": "¿Sabes cuánto vale tu casa de verdad?",
+   "body": "No lo que piden por la del vecino. Lo que se está pagando en tu zona."
+  },
+  {
+   "kicker": "Cómo valoramos",
+   "title": "Con ventas firmadas ante notario.",
+   "body": "Comparamos tu casa con operaciones reales cerradas en Utrera, no con precios de anuncio. Así sabes el precio de salida y hasta dónde negociar."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con VALORACIÓN",
+   "body": "Te pido los datos de tu casa y te preparamos la valoración, gratis y sin compromiso.",
+   "cta": true
+  }
+ ]
+}

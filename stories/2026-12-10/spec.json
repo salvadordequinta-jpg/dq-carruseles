@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-10",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Sabes qué tipo de arras vas a firmar?"
+  },
+  {
+   "kicker": "El error típico",
+   "title": "Firmar un contrato que no dice qué arras son.",
+   "body": "Si no se especifica, cuando una parte se echa atrás cada uno lo interpreta a su manera."
+  },
+  {
+   "kicker": "En dinero",
+   "title": "Con penitenciales, echarte atrás te cuesta el doble.",
+   "body": "Si cobraste una señal y decides no vender, devuelves lo recibido y otro tanto. Piénsalo antes de firmar."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con ARRAS",
+   "body": "Si tienes un contrato delante, lo revisamos contigo antes de firmar.",
+   "cta": true
+  }
+ ]
+}

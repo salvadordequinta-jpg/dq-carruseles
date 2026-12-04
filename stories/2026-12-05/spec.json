@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-05",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Tienes tu casa en varias agencias a la vez?"
+  },
+  {
+   "kicker": "Lo que ve el comprador",
+   "title": "Misma casa, tres anuncios, tres precios.",
+   "body": "Si la encuentra repetida y con precios distintos, piensa que tienes prisa. Y espera a que baje."
+  },
+  {
+   "kicker": "El error típico",
+   "title": "Pensar que más agencias es más difusión.",
+   "body": "Los compradores miran los mismos portales. Más anuncios de tu casa no traen más gente: traen más dudas."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con EXCLUSIVA",
+   "body": "Te cuento cómo trabajamos una venta en exclusiva y qué te comprometemos por escrito.",
+   "cta": true
+  }
+ ]
+}

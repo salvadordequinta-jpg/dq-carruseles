@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-09",
+ "stories": [
+  {
+   "kicker": "Paso a paso",
+   "title": "Qué pasa el día que firmas la venta en la notaría",
+   "body": "Si nunca has vendido una casa, esto es lo que te vas a encontrar."
+  },
+  {
+   "kicker": "En la notaría",
+   "title": "Lectura, firma, pago y llaves.",
+   "body": "El notario lee la escritura y comprueba identidades y cargas. Firmáis, se entrega el pago acordado y le das las llaves al comprador."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con NOTARÍA",
+   "body": "Te cuento qué papeles conviene tener listos antes de ese día.",
+   "cta": true
+  }
+ ]
+}

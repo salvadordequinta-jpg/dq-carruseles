@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-07",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Aún pagas la hipoteca y quieres vender?"
+  },
+  {
+   "kicker": "Cómo se hace",
+   "title": "El banco cobra en la notaría, el mismo día.",
+   "body": "Del precio de venta sale lo que debes. El banco cancela la deuda y tú te llevas el resto. No tienes que adelantar nada."
+  },
+  {
+   "kicker": "El error típico",
+   "title": "Poner precio sin saber cuánto debes.",
+   "body": "Sin el saldo pendiente y la comisión de cancelación no sabes cuánto te queda. Pídeselo a tu banco antes de anunciar."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con HIPOTECA",
+   "body": "Te ayudo a hacer las cuentas de lo que te quedaría limpio.",
+   "cta": true
+  }
+ ]
+}

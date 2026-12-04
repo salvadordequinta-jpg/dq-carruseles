@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-08",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Qué le dices al comprador cuando enseñas tu casa?"
+  },
+  {
+   "kicker": "Lo que oye el comprador",
+   "title": "«Nos vamos en un mes» suena a «rebájame».",
+   "body": "Cualquier prisa que cuentes se convierte en un argumento para ofrecerte menos."
+  },
+  {
+   "kicker": "Cómo evitarlo",
+   "title": "Que la visita la lleve otra persona.",
+   "body": "Sin el propietario delante, el comprador pregunta con más calma y no se escapan frases que luego salen en la oferta."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con VISITAS",
+   "body": "Te cuento cómo filtramos y acompañamos las visitas.",
+   "cta": true
+  }
+ ]
+}

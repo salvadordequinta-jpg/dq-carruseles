@@ -10,3 +10,7 @@
 | 2026-11-24 | Señales de que tu anuncio se está quemando en el portal | Señales de alarma | ANUNCIO |
 | 2026-11-26 | Preparar la casa para vender sin tirar dinero (reformas, despejar, fotos) | Errores que cuestan dinero | PREPARAR |
 | 2026-11-28 | Vender una casa heredada entre hermanos | Paso a paso | HERENCIA |
+| 2026-12-05 | Una agencia en exclusiva o cinco a la vez | Comparativa (varias agencias vs una) | EXCLUSIVA |
+| 2026-12-07 | Vender con hipoteca pendiente (cancelación en notaría, comisión con topes legales) | Dudas resueltas | HIPOTECA |
+| 2026-12-08 | Frases del propietario que bajan el precio en una visita | Antes/después | VISITAS |
+| 2026-12-10 | Los tres tipos de arras (penitenciales, confirmatorias, penales) | Lo que firmas en cada caso | ARRAS |

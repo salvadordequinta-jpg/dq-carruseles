@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-06",
+ "stories": [
+  {
+   "kicker": "Mito o realidad",
+   "title": "«El precio de mi casa lo decide la tasación del banco»",
+   "body": "Lo oímos mucho. Y no funciona así."
+  },
+  {
+   "kicker": "Realidad",
+   "title": "La tasación llega después de pactar el precio.",
+   "body": "La encarga el banco del comprador para darle la hipoteca. Si sale por debajo de lo pactado, le prestan menos y tiene que poner la diferencia o renegociar."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con TASACIÓN",
+   "body": "Te explico cómo poner un precio que aguante la tasación del banco del comprador.",
+   "cta": true
+  }
+ ]
+}
