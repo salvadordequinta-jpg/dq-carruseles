@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-13",
+ "stories": [
+  {
+   "kicker": "La pregunta de la semana",
+   "title": "Si vendo mi casa, ¿quién paga la notaría?",
+   "body": "La respuesta tiene letra pequeña."
+  },
+  {
+   "kicker": "Lo que dice la ley",
+   "title": "La escritura la paga el vendedor; la copia, el comprador.",
+   "body": "Lo dice el artículo 1455 del Código Civil, salvo que pactéis otra cosa. La plusvalía municipal es del vendedor y el ITP, del comprador."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con GASTOS",
+   "body": "Te hago la cuenta de lo que pagas tú al vender y lo que paga el comprador.",
+   "cta": true
+  }
+ ]
+}

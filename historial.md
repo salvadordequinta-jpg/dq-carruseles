@@ -14,3 +14,4 @@
 | 2026-12-07 | Vender con hipoteca pendiente (cancelación en notaría, comisión con topes legales) | Dudas resueltas | HIPOTECA |
 | 2026-12-08 | Frases del propietario que bajan el precio en una visita | Antes/después | VISITAS |
 | 2026-12-10 | Los tres tipos de arras (penitenciales, confirmatorias, penales) | Lo que firmas en cada caso | ARRAS |
+| 2026-12-12 | Vender un piso con inquilino dentro (tanteo y retracto, subrogación del comprador) | Mito vs realidad | INQUILINO |

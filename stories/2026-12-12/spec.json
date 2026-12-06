@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-12",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Tienes el piso alquilado y estás pensando en venderlo?"
+  },
+  {
+   "kicker": "El error típico",
+   "title": "Firmar arras con un comprador sin avisar antes al inquilino.",
+   "body": "Si el inquilino no ha tenido sus 30 días para decidir, puede reclamar la casa después. Primero el burofax, luego las arras."
+  },
+  {
+   "kicker": "En tiempo",
+   "title": "Con el inquilino dentro, la venta va con calendario.",
+   "body": "Cuenta los 30 días naturales que tiene para responder antes de cerrar fecha de notaría con otro comprador."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con INQUILINO",
+   "body": "Te cuento cómo vender tu piso alquilado sin que se caiga la venta.",
+   "cta": true
+  }
+ ]
+}

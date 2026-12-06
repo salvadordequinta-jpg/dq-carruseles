@@ -10,3 +10,5 @@
 | 2026-12-09 | Qué pasa en una venta paso a paso | El día de la firma en notaría | NOTARÍA |
 | 2026-12-10 | Día de carrusel | Tipos de arras | ARRAS |
 | 2026-12-11 | El error que cuesta dinero | Anunciar sin certificado energético | CERTIFICADO |
+| 2026-12-12 | Día de carrusel | Vender con inquilino dentro | INQUILINO |
+| 2026-12-13 | La pregunta de la semana | Quién paga la notaría y los gastos al vender | GASTOS |
