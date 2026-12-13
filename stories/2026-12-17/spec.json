@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-17",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "Os separáis y la casa es de los dos. ¿Qué se puede hacer?"
+  },
+  {
+   "kicker": "Lo que nadie piensa",
+   "title": "La hipoteca no cambia porque os separéis.",
+   "body": "Si uno se queda la casa y el banco no acepta dejarla a un solo nombre, los dos seguís respondiendo de las cuotas."
+  },
+  {
+   "kicker": "En dinero",
+   "title": "Sin acuerdo, la casa puede acabar en subasta.",
+   "body": "Y en subasta se suele vender por debajo de lo que pagaría un comprador normal. Pierden los dos."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con ACUERDO",
+   "body": "Te explico con discreción qué vale vuestra casa y qué opciones tenéis.",
+   "cta": true
+  }
+ ]
+}

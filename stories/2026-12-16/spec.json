@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-16",
+ "stories": [
+  {
+   "kicker": "El error que cuesta dinero",
+   "title": "Parar la venta por un comprador que no sabe si le dan hipoteca.",
+   "body": "Semanas sin enseñar la casa y, al final, el banco dice que no."
+  },
+  {
+   "kicker": "Lo que conviene hacer",
+   "title": "Antes de firmar arras, pregunta cómo va a pagar.",
+   "body": "Si necesita hipoteca, que te enseñe que el banco ya ha estudiado su caso. Y deja por escrito en las arras qué pasa si no se la conceden."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con RESERVA",
+   "body": "Te cuento cómo filtramos a los compradores antes de que tu casa salga del mercado.",
+   "cta": true
+  }
+ ]
+}

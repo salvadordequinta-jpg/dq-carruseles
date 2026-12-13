@@ -15,3 +15,7 @@
 | 2026-12-08 | Frases del propietario que bajan el precio en una visita | Antes/después | VISITAS |
 | 2026-12-10 | Los tres tipos de arras (penitenciales, confirmatorias, penales) | Lo que firmas en cada caso | ARRAS |
 | 2026-12-12 | Vender un piso con inquilino dentro (tanteo y retracto, subrogación del comprador) | Mito vs realidad | INQUILINO |
+| 2026-12-14 | Vender y comprar a la vez: qué va primero | Dos caminos con pros y contras | CAMBIO |
+| 2026-12-15 | Escritura, catastro y realidad que no cuadran | Comprobación antes de anunciar (3 pasos) | ESCRITURA |
+| 2026-12-17 | Divorcio: qué hacer con la vivienda en común | Tres salidas posibles | ACUERDO |
+| 2026-12-19 | Deudas que viajan con la casa (comunidad e IBI) | Lo que aparece el día de la notaría | FIRMA |

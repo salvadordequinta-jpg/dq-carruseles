@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-14",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Quieres cambiar de casa y no sabes si vender o comprar primero?"
+  },
+  {
+   "kicker": "El error típico",
+   "title": "Comprar la nueva sin saber cuánto vale de verdad la tuya.",
+   "body": "Haces números con el precio de los anuncios, firmas arras y luego la tuya se vende por menos. La diferencia sale de tu bolsillo."
+  },
+  {
+   "kicker": "En tiempo",
+   "title": "Vender primero no te obliga a quedarte en la calle.",
+   "body": "Se puede pactar en las arras una fecha de entrega que te dé margen para encontrar y comprar la siguiente."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con CAMBIO",
+   "body": "Te ayudo a ordenar venta y compra para no pagar dos casas a la vez.",
+   "cta": true
+  }
+ ]
+}

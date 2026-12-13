@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-15",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Has hecho obras en tu casa desde que la compraste?"
+  },
+  {
+   "kicker": "Un ejemplo",
+   "title": "Cerraste la terraza y ahora es un dormitorio más.",
+   "body": "En casa hay tres dormitorios. En la escritura, dos y una terraza. Para la tasadora del banco del comprador, esa diferencia cuenta."
+  },
+  {
+   "kicker": "La consecuencia",
+   "title": "Si la tasación sale condicionada, la hipoteca se para.",
+   "body": "El comprador no puede firmar hasta que se regularice. Y mientras, tu venta queda en el aire."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con ESCRITURA",
+   "body": "Te digo qué mirar en tu nota simple antes de anunciar la casa.",
+   "cta": true
+  }
+ ]
+}

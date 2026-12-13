@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-19",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Sabes qué deudas se quedan en tu casa aunque la vendas?"
+  },
+  {
+   "kicker": "El error típico",
+   "title": "Pedir el certificado de la comunidad la víspera de la firma.",
+   "body": "El secretario tiene hasta siete días naturales para darlo. Si no llega, el notario no puede autorizar la venta salvo que el comprador te exima."
+  },
+  {
+   "kicker": "En dinero",
+   "title": "Un recibo pendiente se acaba descontando del precio.",
+   "body": "El comprador no quiere heredar deudas de comunidad ni de IBI. Si aparecen en la notaría, toca pagarlas o rebajarlas allí mismo."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con FIRMA",
+   "body": "Te digo qué papeles preparar para llegar a la notaría sin sorpresas.",
+   "cta": true
+  }
+ ]
+}

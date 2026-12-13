@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-18",
+ "stories": [
+  {
+   "kicker": "Paso a paso",
+   "title": "Aceptas una oferta. ¿Qué pasa hasta la notaría?",
+   "body": "Te lo cuento en orden."
+  },
+  {
+   "kicker": "El camino",
+   "title": "Arras, hipoteca del comprador, papeles y firma.",
+   "body": "Firmáis las arras. El comprador pide su hipoteca y el banco tasa la casa. Tú reúnes el certificado de la comunidad y el último IBI. Y se fija día de notaría."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con PASOS",
+   "body": "Te mando la lista de lo que tienes que tener preparado en cada paso.",
+   "cta": true
+  }
+ ]
+}

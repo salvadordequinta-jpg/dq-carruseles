@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-20",
+ "stories": [
+  {
+   "kicker": "Si estás pensando en vender",
+   "title": "¿Sabes cuánto pagarían hoy por tu casa?",
+   "body": "No lo que piden los anuncios de tu calle. Lo que se ha pagado de verdad."
+  },
+  {
+   "kicker": "Cómo lo calculamos",
+   "title": "Con ventas reales firmadas ante notario en tu zona.",
+   "body": "Comparamos tu casa con operaciones cerradas parecidas. Así el precio sale de lo que se ha vendido, no de lo que se anuncia."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con VALORACIÓN",
+   "body": "Vamos a tu casa y te la valoramos sin coste ni compromiso. O llámanos al 693 25 96 65.",
+   "cta": true
+  }
+ ]
+}
