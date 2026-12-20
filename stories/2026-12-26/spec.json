@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-26",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "Se venden menos casas y los precios siguen subiendo. ¿Y la tuya?"
+  },
+  {
+   "kicker": "En la práctica",
+   "title": "El comprador tiene más tiempo y menos prisa por ofertar.",
+   "body": "Con menos operaciones, quien compra puede ver más casas antes de decidirse. Si la tuya está cara al lado de otras parecidas, lo nota enseguida."
+  },
+  {
+   "kicker": "El error típico",
+   "title": "Leer «los precios suben un 11,9%» y subírselo a tu casa.",
+   "body": "Es una media de toda España. Lo que vale tu casa lo dicen las ventas reales de viviendas parecidas en tu zona, firmadas ante notario."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con MERCADO",
+   "body": "Te enseño ventas reales cerradas cerca de tu casa.",
+   "cta": true
+  }
+ ]
+}

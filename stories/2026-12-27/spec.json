@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-27",
+ "stories": [
+  {
+   "kicker": "El error que cuesta dinero",
+   "title": "Bajar el precio un poco cada mes.",
+   "body": "Parece prudente. Desde el otro lado se ve de otra manera."
+  },
+  {
+   "kicker": "Por qué",
+   "title": "Quien compra ve las rebajas y espera a la siguiente.",
+   "body": "Muchos portales marcan cuándo un anuncio baja de precio. Si cada mes bajas un poco, el comprador piensa que el mes que viene estará más barata y no hace oferta."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con REBAJA",
+   "body": "Te digo si tu precio está bien puesto con ventas reales de tu zona.",
+   "cta": true
+  }
+ ]
+}

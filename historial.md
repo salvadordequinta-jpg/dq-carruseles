@@ -19,3 +19,7 @@
 | 2026-12-15 | Escritura, catastro y realidad que no cuadran | Comprobación antes de anunciar (3 pasos) | ESCRITURA |
 | 2026-12-17 | Divorcio: qué hacer con la vivienda en común | Tres salidas posibles | ACUERDO |
 | 2026-12-19 | Deudas que viajan con la casa (comunidad e IBI) | Lo que aparece el día de la notaría | FIRMA |
+| 2026-12-21 | Vender por tu cuenta: las tareas que no se ven | Checklist de tareas invisibles | VENDER |
+| 2026-12-22 | Cómo filtramos al comprador antes de enseñar la casa | Entre bastidores | FILTRO |
+| 2026-12-24 | Vender en 2027: qué dejar hecho en enero (nota simple, recibos, certificado, precio) | Hoja de ruta en 3 pasos | ENERO |
+| 2026-12-26 | Cómo cierra 2026: menos compraventas y precios al alza (INE) | Tendencias del mercado | MERCADO |

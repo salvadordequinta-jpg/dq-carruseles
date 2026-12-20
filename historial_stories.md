@@ -19,3 +19,10 @@
 | 2026-12-18 | Qué pasa en una venta paso a paso | De la oferta aceptada a la notaría | PASOS |
 | 2026-12-19 | Día de carrusel | Deudas que viajan con la casa (comunidad e IBI) | FIRMA |
 | 2026-12-20 | Recordatorio de valoración gratuita | Valorar con ventas reales ante notario | VALORACIÓN |
+| 2026-12-21 | Día de carrusel | Vender por tu cuenta | VENDER |
+| 2026-12-22 | Día de carrusel | Filtrar al comprador antes de la visita | FILTRO |
+| 2026-12-23 | La pregunta de la semana | ¿Tengo que estar en casa en las visitas? | LLAVES |
+| 2026-12-24 | Día de carrusel | Vender en 2027: empezar en enero | ENERO |
+| 2026-12-25 | Qué pasa en una venta paso a paso | La nota simple | NOTA |
+| 2026-12-26 | Día de carrusel | Cierre de 2026: menos ventas, precios al alza | MERCADO |
+| 2026-12-27 | El error que cuesta dinero | Bajar el precio un poco cada mes | REBAJA |

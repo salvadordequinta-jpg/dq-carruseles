@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-25",
+ "stories": [
+  {
+   "kicker": "Paso a paso de una venta",
+   "title": "Lo primero que miramos no es la casa: es la nota simple.",
+   "body": "Un papel del Registro de la Propiedad que dice mucho antes de la primera visita."
+  },
+  {
+   "kicker": "Qué te dice",
+   "title": "Quién es el dueño y qué cargas tiene la casa.",
+   "body": "Titulares, hipotecas, embargos y otras cargas inscritas. Si algo no cuadra con lo que crees, mejor saberlo antes de buscar comprador que el día de las arras."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con NOTA",
+   "body": "Te ayudo a pedirla y te explico qué significa lo que pone.",
+   "cta": true
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-24",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Quieres vender en 2027? Hay cosas que puedes hacer ya."
+  },
+  {
+   "kicker": "El error típico",
+   "title": "Ponerle precio antes de tener los papeles.",
+   "body": "Aparece un comprador y falta el certificado energético o la escritura no está a mano. Mientras lo buscas, el comprador sigue mirando otras casas."
+  },
+  {
+   "kicker": "Para empezar",
+   "title": "La nota simple se puede pedir por internet.",
+   "body": "Te dice a nombre de quién está la casa y si tiene cargas. Es lo primero que van a mirar el comprador y su banco, así que mejor verla tú antes."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con ENERO",
+   "body": "Te digo qué papeles te faltan para vender en 2027.",
+   "cta": true
+  }
+ ]
+}

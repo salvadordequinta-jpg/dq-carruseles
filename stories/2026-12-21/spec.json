@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-21",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Estás pensando en vender tu casa por tu cuenta?"
+  },
+  {
+   "kicker": "El error típico",
+   "title": "Abrir la puerta a todo el que llama.",
+   "body": "Si no preguntas antes cómo va a pagar, pierdes tardes con gente que no puede comprar. Y cada semana así es una semana más con la casa en el portal."
+  },
+  {
+   "kicker": "Lo que no se ve",
+   "title": "Unas arras mal redactadas pueden tumbar la venta.",
+   "body": "Plazos que no cuadran con la hipoteca del comprador o un tipo de arras que no era el que querías. Es el papel más delicado antes de la notaría."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con VENDER",
+   "body": "Te cuento qué haríamos con tu casa, sin compromiso.",
+   "cta": true
+  }
+ ]
+}

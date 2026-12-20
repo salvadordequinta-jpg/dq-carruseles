@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-22",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "¿Sabes qué le preguntamos a un comprador antes de enseñarle tu casa?"
+  },
+  {
+   "kicker": "Un ejemplo",
+   "title": "Le encanta tu casa, pero antes tiene que vender la suya.",
+   "body": "Si lo sabes desde el principio, decides si te interesa esperar. Si te enteras al firmar las arras, ya has perdido semanas."
+  },
+  {
+   "kicker": "En tiempo",
+   "title": "Cada visita sin filtro es una tarde fuera de casa.",
+   "body": "Recoger, ventilar, salir con los niños. Si quien viene no puede comprar, todo ese esfuerzo no sirve para nada."
+  },
+  {
+   "kicker": "Te respondo yo",
+   "title": "Respóndeme con FILTRO",
+   "body": "Te explico cómo organizamos las visitas para que solo entre quien puede comprar.",
+   "cta": true
+  }
+ ]
+}
