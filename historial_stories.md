@@ -26,3 +26,5 @@
 | 2026-12-25 | Qué pasa en una venta paso a paso | La nota simple | NOTA |
 | 2026-12-26 | Día de carrusel | Cierre de 2026: menos ventas, precios al alza | MERCADO |
 | 2026-12-27 | El error que cuesta dinero | Bajar el precio un poco cada mes | REBAJA |
+| 2026-12-24 | Día de carrusel | Felicitación de Navidad (sustituye a ENERO) | — |
+| 2026-12-25 | Sin publicación (stories de la nota simple en pausa) | — | — |

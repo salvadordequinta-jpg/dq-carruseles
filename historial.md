@@ -23,3 +23,4 @@
 | 2026-12-22 | Cómo filtramos al comprador antes de enseñar la casa | Entre bastidores | FILTRO |
 | 2026-12-24 | Vender en 2027: qué dejar hecho en enero (nota simple, recibos, certificado, precio) | Hoja de ruta en 3 pasos | ENERO |
 | 2026-12-26 | Cómo cierra 2026: menos compraventas y precios al alza (INE) | Tendencias del mercado | MERCADO |
+| 2026-12-24 | Felicitación de Navidad (sustituye a "Vender en 2027", que queda pendiente de reprogramar) | Felicitación | — |
