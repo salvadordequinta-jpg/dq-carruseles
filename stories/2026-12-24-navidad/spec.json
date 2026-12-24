@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-24-navidad",
+ "stories": [
+  {
+   "tipo": "post",
+   "kicker": "Nuevo en el perfil",
+   "title": "Nuestra felicitación de Navidad."
+  },
+  {
+   "kicker": "Esta noche",
+   "title": "Que no falte nadie en la mesa.",
+   "body": "Feliz Nochebuena de parte de todo el equipo de Luis de Quinta Inmobiliaria."
+  },
+  {
+   "kicker": "Nos vemos en 2027",
+   "title": "Feliz Navidad, Utrera.",
+   "body": "Descansad, disfrutad de los vuestros y gracias por este año.",
+   "cta": true
+  }
+ ]
+}
